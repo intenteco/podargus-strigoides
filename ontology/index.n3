@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/podargus-strigoides> a eco:AvianSpecimen ;
+    dct:title "Tawny frogmouth (Podargus strigoides)" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/podargus-strigoides#taxon> .

@@ -1,0 +1,20 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/podargus-strigoides> a eco:AvianSpecimen ;
+    dct:title "Tawny frogmouth (Podargus strigoides)" ;
+    dwc:scientificName "Podargus strigoides" ;
+    dwc:vernacularName "Tawny frogmouth" ;
+    dwc:order "Caprimulgiformes" ;
+    dwc:family "Podargidae" ;
+    eco:bodyPlan "caprimulgiform_branch_stump" ;
+    eco:bodyLengthM "0.42"^^xsd:decimal ;
+    eco:spanM "0.75"^^xsd:decimal ;
+    eco:adultMassKg "0.35"^^xsd:decimal ;
+    eco:groundContact "toe_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/podargus-strigoides#socket_toe_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/podargus-strigoides#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/podargus-strigoides#socket_gaze> .
