@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 187584,
-    "path": "\\\\?\\C:\\github\\eco-intent\\podargus-strigoides\\dist\\podargus-strigoides.10d",
+    "path": "\\/?/<workspace>/eco-intent/podargus-strigoides/dist/podargus-strigoides.10d",
     "sha256": "f89576cf7d2fbd92468af92c9e92850237c6ec787a590c6abc18c4f5b4a95bcc"
   },
   "textures": {
