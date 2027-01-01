@@ -19,7 +19,7 @@
       0.1749500036239624,
       -0.03122999519109726
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 40,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 11360,
     "vertex_count": 5762,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 187584,
-    "path": "\\/?/<workspace>/eco-intent/podargus-strigoides/dist/podargus-strigoides.10d",
-    "sha256": "f89576cf7d2fbd92468af92c9e92850237c6ec787a590c6abc18c4f5b4a95bcc"
+    "bytes": 1743040,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\podargus-strigoides\\subd\\export\\podargus-strigoides-pbr.10d",
+    "sha256": "f6f9960400b48f36504f142e7b3eab46682bfc4035a52f81412e98d72e3cc3bf"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 174719,
+      "bytes": 4829902,
       "camera_distance_applied": 0.7664468288421631,
       "camera_distance_requested": 0.7664468288421631,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "40f7d5d6d87f27c930f1fd6a8e5307ce64de2659ccdcff729c2417d98850ea7d",
+      "sha256": "7a0faabdec92ff837bbfe6c694a023c822381da2a1e79713785894d7a7c835f6",
       "width": 2048
     },
     {
-      "bytes": 162723,
+      "bytes": 4820922,
       "camera_distance_applied": 0.7664468288421631,
       "camera_distance_requested": 0.7664468288421631,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "f64ff9e6c184ac6f00363907ee8d89190f6fa800aec66e2677a1ff98c2aab3a8",
+      "sha256": "f0373db2a7a4c94e069f37fc379f57941872279e16fac473eefb5c9a4c28c941",
       "width": 2048
     },
     {
-      "bytes": 221328,
+      "bytes": 4819105,
       "camera_distance_applied": 0.7664468288421631,
       "camera_distance_requested": 0.7664468288421631,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "8466650d45581e64af890c20bcdca99466a95bc78d5b3f47cc30b257c578e6f5",
+      "sha256": "c80e665f1164ad2e90d8a4a08f852602c97a0420559e9c763dc313990de2e747",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-20",
-  "slug": "podargus-strigoides",
-  "inspected_by_generator": false
+  ]
 }
