@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1349568,
-    "path": "\\\\?\\C:\\github\\eco-intent\\podargus-strigoides\\dist\\podargus-strigoides-pbr.10d",
+    "path": "podargus-strigoides/dist/podargus-strigoides-pbr.10d",
     "sha256": "62874332d1293efa637bceeb7db61264959d953b4097cba77756560634049b39"
   },
   "textures": {
     "asset_key": "outputs/podargus-strigoides-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\podargus-strigoides\\dist\\podargus-strigoides.hmc",
+    "hmc_path": "podargus-strigoides/dist/podargus-strigoides.hmc",
     "hmc_sha256": "924c16d29b3275f8a6fce576ff797e6a29712a6990a207dcb56d7f68929dc3d7",
     "requested": 2,
     "resident": 2
